@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    padding: 0 35px;
+}
+/* Слайдер */
+.slick-slider {
+}
+
+
+/* Слайдер запущен */
+/* Слайдер с точками */
+/* Ограничивающая оболочка */
+.slick-list {
+}
+
+
+/* Лента слайдов */
+.slick-track {
+  display: flex;
+}
+
+
+/* Слайд */
+/* Слайд активный (показывается) */
+/* Слайд основной */
+/* Слайд по центру */
+/* Клонированный слайд */
+/* Стрелка */
+.slick-arrow {
+}
+
+
+/* Стрелка влево */
+/* Стрелка вправо */
+.slick-arrow.slick-next {
+}
+
+
+/* Стрелка не активная */
+.slick-arrow.slick-disabled {
+}
+
+
+/* Точки (булиты) */
+.slick-dots {
+    display: flex;
+}
+
+
+.slick-dots li {
+}
+
+
+/* Активная точка */
+.slick-dots li.slick-active {
+}
+
+
+/* Элемент точки */
+.slick-dots li button {
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.headerCon {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 3px solid rgb(209, 53, 41);
+    padding-bottom: 10px;
+}
+
+img {
+    width: 75px;
+}
+.headerCon__menu {
+    align-items: center;
+    justify-items: center;
+}
+.headerCon__menu ul {
+    display: flex;
+    list-style: none;
+}
+.headerCon__menu ul li {
+    margin-right: 25px;
+}
+.headerCon__menu ul li:last-child {
+    margin-right: 0;
+}
+
+.headerCon a {
+    text-decoration: none;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    transition: 0.3s;
+}
+.headerCon a:hover {
+    text-decoration: none;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 800;
+    color: rgb(209, 53, 41);
+    transition: 0.3s;
+}
+.headerCon__sign a {
+    color: white;
+    padding: 8px 30px;
+    background-color: rgb(209, 53, 41);
+    border: solid 1px;
+    border-radius: 20px;
+    border-color: rgb(209, 53, 41);
+    transition: 0.3s;
+}
+.headerCon__sign a:hover {
+    color: white;
+    background-color: rgb(245, 83, 72);
+    border: solid 1px;
+    border-radius: 20px;
+    border-color: rgb(245, 83, 72);
+    transition: 0.3s;
+}
+
+
+/* MAIN */
+main {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    font-family: "Roboto";
+}
+
+/* Sliders */
+.mainCon__slideCon_slider {
+    display: flex;  
+    align-items: center;
+}
+.mainCon__slideCon__slide {
+    min-width: 250px;
+    min-height: 300px;
+}
+
+
+/* Parts of sliders */
+.mainCon__slideCon__slide_img {
+    width: 100%;
+}
+.mainCon__slideCon__slide_info {
+    list-style: none;
+}
+
+
+/* Text of sliders */
+.mainCon__slideCon__slide_info h1 {
+    color: #000;
+}
+.mainCon__slideCon__slide_info p {
+    color: #000;
+}
+.mainCon__slideCon__slide_info a {
+    padding: 2.5px 2.5px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    border: solid rgb(209, 53, 41);
+    border-radius: 10px;
+    background-color: rgb(209, 53, 41);
+}
